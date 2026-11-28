@@ -15,7 +15,7 @@
 
 > **Hiring? Start here**<br>
 > ▶ **Try:** [Delegate live demo](https://trydelegate.app), no sign-up<br>
-> ▶ **Read:** [the Delegate case study](https://github.com/LiamSDD/delegate/blob/main/docs/CASE_STUDY.md)<br>
+> ▶ **Read:** [the Delegate case study](https://trydelegate.app/docs/case-study)<br>
 > ▶ **Looking for:** Applied AI Engineer roles · remote · EU or Canada<br>
 > ▶ **Contact:** [liam@ozcagency.com](mailto:liam@ozcagency.com) (my own agency's domain) · [book a 20-min call](https://cal.com/liamsdd/intro-call)
 
@@ -46,7 +46,7 @@ Software protection and licensing for games and desktop apps: code virtualisatio
 </td>
 <td width="50%" valign="top">
 
-### <img src="assets/icons/delegate-mark.svg" alt="" height="36" align="absmiddle">&nbsp;[Delegate](https://github.com/LiamSDD/delegate)
+### <img src="assets/icons/delegate-mark.svg" alt="" height="36" align="absmiddle">&nbsp;[Delegate](https://trydelegate.app)
 `open source` `TypeScript` `multi-agent`
 
 <a href="assets/demos/delegate-demo-1080p60.mp4"><img src="assets/demos/delegate-full.webp" alt="Delegate demo: a company URL goes in, agents audit it in parallel, and Build it crawls the site into a tested assistant" width="100%"></a>
@@ -54,7 +54,7 @@ Software protection and licensing for games and desktop apps: code virtualisatio
 Turns a goal, a company URL or a repo into finished, verified work. Agents run in parallel, every claim is checked against its source, and risky actions wait for approval.
 
 **2,700 tests** · runs for $0 on free models<br>
-[live demo](https://trydelegate.app) · [video](assets/demos/delegate-demo-1080p60.mp4) · [case study](https://github.com/LiamSDD/delegate/blob/main/docs/CASE_STUDY.md)
+[live demo](https://trydelegate.app) · [video](assets/demos/delegate-demo-1080p60.mp4) · [case study](https://trydelegate.app/docs/case-study)
 
 </td>
 </tr>
