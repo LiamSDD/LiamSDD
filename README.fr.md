@@ -14,7 +14,7 @@
 </picture>
 
 > **Vous recrutez ? Commencez ici**<br>
-> ▶ **Essayer :** [la démo en ligne de Delegate](https://delegate-beryl.vercel.app), sans inscription<br>
+> ▶ **Essayer :** [la démo en ligne de Delegate](https://trydelegate.app), sans inscription<br>
 > ▶ **Lire :** [l'étude de cas Delegate](https://github.com/LiamSDD/delegate/blob/main/docs/CASE_STUDY.md) (en anglais)<br>
 > ▶ **Je cherche :** un poste d'ingénieur IA (Applied AI Engineer), en télétravail, depuis l'UE ou le Canada<br>
 > ▶ **Contact :** [liam@ozcagency.com](mailto:liam@ozcagency.com) (adresse de ma propre agence) · [réserver un appel de 20 min](https://cal.com/liamsdd/intro-call)
@@ -54,7 +54,7 @@ Protection logicielle et gestion de licences pour jeux vidéo et applications de
 À partir d'un objectif, du site d'une entreprise ou d'un dépôt GitHub, Delegate livre un travail abouti et vérifié : les agents travaillent en parallèle, chaque affirmation est sourcée, et toute action sensible attend votre feu vert.
 
 **2 700 tests** · fonctionne à coût zéro sur des modèles gratuits<br>
-[démo en ligne](https://delegate-beryl.vercel.app) · [vidéo](assets/demos/delegate-demo-1080p60.mp4) · [étude de cas](https://github.com/LiamSDD/delegate/blob/main/docs/CASE_STUDY.md)
+[démo en ligne](https://trydelegate.app) · [vidéo](assets/demos/delegate-demo-1080p60.mp4) · [étude de cas](https://github.com/LiamSDD/delegate/blob/main/docs/CASE_STUDY.md)
 
 </td>
 </tr>

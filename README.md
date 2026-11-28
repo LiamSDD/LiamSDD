@@ -14,7 +14,7 @@
 </picture>
 
 > **Hiring? Start here**<br>
-> ▶ **Try:** [Delegate live demo](https://delegate-beryl.vercel.app), no sign-up<br>
+> ▶ **Try:** [Delegate live demo](https://trydelegate.app), no sign-up<br>
 > ▶ **Read:** [the Delegate case study](https://github.com/LiamSDD/delegate/blob/main/docs/CASE_STUDY.md)<br>
 > ▶ **Looking for:** Applied AI Engineer roles · remote · EU or Canada<br>
 > ▶ **Contact:** [liam@ozcagency.com](mailto:liam@ozcagency.com) (my own agency's domain) · [book a 20-min call](https://cal.com/liamsdd/intro-call)
@@ -54,7 +54,7 @@ Software protection and licensing for games and desktop apps: code virtualisatio
 Turns a goal, a company URL or a repo into finished, verified work. Agents run in parallel, every claim is checked against its source, and risky actions wait for approval.
 
 **2,700 tests** · runs for $0 on free models<br>
-[live demo](https://delegate-beryl.vercel.app) · [video](assets/demos/delegate-demo-1080p60.mp4) · [case study](https://github.com/LiamSDD/delegate/blob/main/docs/CASE_STUDY.md)
+[live demo](https://trydelegate.app) · [video](assets/demos/delegate-demo-1080p60.mp4) · [case study](https://github.com/LiamSDD/delegate/blob/main/docs/CASE_STUDY.md)
 
 </td>
 </tr>
