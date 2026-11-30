@@ -46,7 +46,7 @@ Software protection and licensing for games and desktop apps: code virtualisatio
 </td>
 <td width="50%" valign="top">
 
-### <img src="assets/icons/delegate-mark.svg" alt="" height="36" align="absmiddle">&nbsp;[Delegate](https://trydelegate.app)
+### <img src="assets/icons/delegate-mark.svg" alt="" height="36" align="absmiddle">&nbsp;[Delegate](https://github.com/LiamSDD/delegate)
 `open source` `TypeScript` `multi-agent`
 
 <a href="assets/demos/delegate-demo-1080p60.mp4"><img src="assets/demos/delegate-full.webp" alt="Delegate demo: a company URL goes in, agents audit it in parallel, and Build it crawls the site into a tested assistant" width="100%"></a>

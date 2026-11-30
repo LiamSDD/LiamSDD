@@ -46,7 +46,7 @@ Protection logicielle et gestion de licences pour jeux vidéo et applications de
 </td>
 <td width="50%" valign="top">
 
-### <img src="assets/icons/delegate-mark.svg" alt="" height="36" align="absmiddle">&nbsp;[Delegate](https://trydelegate.app)
+### <img src="assets/icons/delegate-mark.svg" alt="" height="36" align="absmiddle">&nbsp;[Delegate](https://github.com/LiamSDD/delegate)
 `open source` `TypeScript` `multi-agents`
 
 <a href="assets/demos/delegate-demo-1080p60.mp4"><img src="assets/demos/delegate-full.webp" alt="Démo Delegate : une URL d'entreprise entre, des agents l'auditent en parallèle, puis Build it transforme le site en assistant testé" width="100%"></a>
