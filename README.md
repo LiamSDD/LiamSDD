@@ -3,29 +3,29 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="LiamSDD, Applied AI Engineer and Claude Code specialist. I ship software, apps and products efficiently with AI in the loop: clean code, real harnesses, users first. Available for work, remote, EU and Canada. Founder of Aegis and Uplyze." src="assets/banner-dark.svg" width="100%">
+  <img alt="LiamSDD, Security Engineer: client, server and software security, AI-powered. I protect software, servers and data against skilled attackers, with AI in my defence and testing. Available for work, remote, EU and Canada (no visa needed). Security since 2018. Founder of Aegis and Uplyze." src="assets/banner-dark.svg" width="100%">
 </picture>
 
-<a href="assets/demos/reel.mp4"><img src="assets/demos/reel.avif" alt="90-second reel of LiamSDD's projects" width="100%"></a>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark-v5.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stats-light-v5.svg">
-  <img alt="3,000+ licence activations with Aegis. 5 products built and shipped. About 2 years engineering with coding agents daily. 3,358 tests in my open-source projects." src="assets/stats-dark-v5.svg" width="100%">
+  <img alt="8 years of client and server security. 3,000+ licence activations with Aegis. 3+ years working with AI agents daily. 3,358 tests in my open-source projects." src="assets/stats-dark-v5.svg" width="100%">
 </picture>
 
-> **Hiring? Start here**<br>
-> ▶ **Try:** [Delegate live demo](https://trydelegate.app), no sign-up<br>
-> ▶ **Read:** [the Delegate case study](https://trydelegate.app/docs/case-study)<br>
-> ▶ **Looking for:** Applied AI Engineer roles · remote · EU or Canada<br>
-> ▶ **Contact:** [liam@ozcagency.com](mailto:liam@ozcagency.com) (my own agency's domain) · [book a 20-min call](https://cal.com/liamsdd/intro-call)
+> **Hiring a security engineer? Here's the 30-second version.**<br>
+> **What I do:** I protect software, servers and data. For 8 years I built, sold and defended my own security product, Aegis (2018 to 2026).<br>
+> **Proof:** 3,000+ licence activations · paid pentests and bug bounties · held up against AI-assisted attacks in 2025 and 2026 · 3+ years shipping with AI agents daily<br>
+> **Looking for:** application, product or infrastructure security roles · remote from the EU or Canada, or hybrid in France · available now<br>
+> ▶ [Read the Aegis security case study](https://liamsdd.github.io/writing/aegis/) · [book a 20-min call](https://cal.com/liamsdd/intro-call) · [liam@ozcagency.com](mailto:liam@ozcagency.com)
 
-## What I bring
+## What I can do for your team
 
-- **AI speed, reviewable code.** Coding agents in a harness I built: tests first, small PRs, verified before "done".
-- **Users first.** I design from what people see and need, then build back to simple, fast flows.
-- **AI that stays cheap.** Model routing, caching and token budgets keep LLM features affordable.
-- **Software and cyber security.** Client- and server-side protection (custom packer, code virtualisation, anti-tamper), exploit patching, encrypted traffic, and full authentication systems: server-validated keys, sessions, HMAC signing. Learned and applied hands-on, in real time, across many iterations of Aegis's commercial production builds.
-- **End-to-end ownership.** I've built, shipped and sold my own products.
+- **Stop tampered clients.** I harden native C++ apps against tampering and reverse engineering: integrity checks, anti-debugging, code virtualisation, a custom packer, and protection that changes on every build.
+- **Keep the server in charge.** Licences, sessions and device checks are decided on the server, behind rate limiting, IP allow-listing and row-level security, with traffic encrypted end to end.
+- **Prove it under real attack.** I paid pentesters and ran bug bounties on my own product. In late 2025 and early 2026, skilled pentesters attacked it with AI tools, and it held up.
+- **Put AI on defence.** AI reads my logs, flags crack attempts, reviews code and fuzzes; my countermeasures react in real time.
+- **Run AI agents safely.** 3+ years working with AI agents every day. My automated, deployed agents run under rules I set, enforced in code by my own guardrails: no destructive commands, no leaked secrets, nothing marked done without proof.
+- **Work in a team, or lead one.** I built Aegis with engineers and experts from my network, sold it through 4 resellers in France, Asia and the US, and owned it end to end.
 
 ## Featured work
 
@@ -34,13 +34,13 @@
 <td width="50%" valign="top">
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/aegis-logo-white-text.svg"><source media="(prefers-color-scheme: light)" srcset="assets/aegis-logo-black-text.svg"><img alt="Aegis" src="assets/aegis-logo-white-text.svg" height="30"></picture>
-`founder` `C++` `C` `security`
+`security` `anti-tamper` `C++` `founder`
 
 <a href="assets/demos/aegis-demo-1080p60.mp4"><img src="assets/demos/aegis-loop.gif" alt="Aegis demo: an unprotected game build goes in and ships with seven protection layers" width="100%"></a>
 
-Software protection and licensing for games and desktop apps: code virtualisation, encryption at rest, licence keys and anti-tamper, enforced client and server side.
+Protection, authentication and licensing for Windows games and desktop apps, used by mid-size Steam studios and indie developers. Hardened C++ client, licence checks on the server, tested by paid pentesters and AI-assisted attacks.
 
-**3,000+ licence activations** · CEO, founder and AI engineer · May 2024 – Aug 2026<br>
+**3,000+ licence activations** · founder and security engineer · May 2018 to Oct 2026<br>
 [shieldaegis.cloud](https://shieldaegis.cloud) · [video](assets/demos/aegis-demo-1080p60.mp4) · [case study](https://liamsdd.github.io/writing/aegis/) · private source
 
 </td>
@@ -66,7 +66,7 @@ Turns a goal, a company URL or a repo into finished, verified work. Agents run i
 
 <a href="assets/demos/claude-code-harness-pro-max-demo.mp4"><img src="assets/demos/claude-code-harness-pro-max-full.webp" alt="Harness demo: it blocks rm -rf /, a leaked API key, and a claim of passing tests with no test run" width="100%"></a>
 
-Guardrails for AI coding agents: blocks destructive commands and leaked secrets, caps cost, and makes the agent prove its work.
+Security guardrails for AI coding agents: blocks destructive commands and leaked secrets, caps cost, and makes the agent prove its work.
 
 **238 tests** · 0 dependencies · works with 6 coding agents<br>
 [source](https://github.com/LiamSDD/claude-code-harness-pro-max) · [video](assets/demos/claude-code-harness-pro-max-demo.mp4)
@@ -81,7 +81,7 @@ Guardrails for AI coding agents: blocks destructive commands and leaked secrets,
 
 All-in-one growth AI for creators and businesses: AI replies and DMs, content, scheduling and insights in one place.
 
-**Live product** with paid plans · CEO, founder and AI engineer · Jun 2025 – Oct 2026<br>
+**Live product** with paid plans · CEO, founder and AI engineer · Jun 2025 to Oct 2026<br>
 [uplyze.ai](https://uplyze.ai) · [video](assets/demos/uplyze-demo-1080p60.mp4) · [case study](https://liamsdd.github.io/writing/uplyze/)
 
 </td>
@@ -116,13 +116,17 @@ Renders SVG to crisp, transparent PNGs with only the Python standard library.
 </tr>
 </table>
 
+<a href="assets/demos/reel.mp4"><img src="assets/demos/reel.avif" alt="90-second reel of LiamSDD's projects" width="100%"></a>
+
+
 **Also built:** ChatFlow (AI replies for Instagram, Messenger and WhatsApp) and Vocalis (AI song generation from a consented voice).
 
 ## Stack
 
+**Security:** anti-tamper · code virtualisation · applied cryptography · server and database hardening · pentesting · AI-assisted defence<br>
 **Daily:** Python · TypeScript · C++ · C · Postgres · Next.js · React · Electron<br>
 **AI:** Claude Code · Anthropic API · Codex · Cursor · MCP · multi-agent · evals<br>
-**Ask me about:** agent runtimes without frameworks · code virtualisation · cutting LLM cost
+**Ask me about:** protecting software on the client and the server · classifying crack attempts with AI · hardening servers and databases
 
 ---
 
