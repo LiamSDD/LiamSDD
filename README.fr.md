@@ -123,7 +123,7 @@ Convertit des SVG en PNG nets et transparents avec la seule bibliothèque standa
 
 ## Compétences techniques
 
-**Sécurité :** packers et DRM côté serveur · anti-falsification et anti-débogage · virtualisation du code · cryptographie appliquée · durcissement des serveurs et des bases de données · tests d'intrusion · défense assistée par l'IA<br>
+**Sécurité :** packers et DRM côté serveur · anti-falsification et anti-débogage · virtualisation du code · cryptographie appliquée · durcissement des serveurs et des bases de données · tests d'intrusion · défense renforcée par des agents IA<br>
 **Outils de rétro-ingénierie face auxquels je protège les logiciels :** IDA · Ghidra · Binary Ninja · x64dbg · Process Hacker<br>
 **Au quotidien :** C++ · C · Python · TypeScript · PHP · SQL · Postgres · Next.js · React · Electron<br>
 **Agents IA :** Claude Code · API Anthropic · Codex · Cursor · MCP · multi-agents · évaluations · agents automatisés encadrés par des règles de sécurité codées<br>
