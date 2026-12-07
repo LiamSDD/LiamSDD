@@ -116,7 +116,7 @@ Convertit des SVG en PNG nets et transparents avec la seule bibliothèque standa
 </tr>
 </table>
 
-<a href="assets/demos/reel.mp4"><img src="assets/demos/reel.avif" alt="Montage de 90 secondes des projets de LiamSDD" width="100%"></a>
+<a href="assets/demos/reel.mp4"><img src="assets/posters/reel.jpg" alt="Montage de 90 secondes des projets de LiamSDD (cliquez pour lancer la vidéo)" width="100%"></a>
 
 
 **Autres réalisations :** ChatFlow (réponses automatiques par IA sur Instagram, Messenger et WhatsApp) et Vocalis (création de chansons par IA à partir d'une voix utilisée avec le consentement de son auteur).

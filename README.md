@@ -116,7 +116,7 @@ Turns SVG into crisp, transparent PNGs with nothing but the Python standard libr
 </tr>
 </table>
 
-<a href="assets/demos/reel.mp4"><img src="assets/demos/reel.avif" alt="90-second reel of LiamSDD's projects" width="100%"></a>
+<a href="assets/demos/reel.mp4"><img src="assets/posters/reel.jpg" alt="90-second reel of LiamSDD's projects (click to play)" width="100%"></a>
 
 
 **Also built:** ChatFlow (AI replies for Instagram, Messenger and WhatsApp) and Vocalis (AI song generation from a consented voice).
