@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="LiamSDD, ingénieur sécurité applicative et infrastructure augmentée par l'IA. Cyber Security, AI Engineer, protection logicielle, hardening serveur, défense assistée par IA. Disponible en télétravail depuis l'UE ou le Canada, sans visa. Dans la sécurité depuis 2018. Concepteur d'Aegis." src="assets/banner-dark.svg" width="100%">
+  <img alt="LiamSDD, ingénieur sécurité applicative et infrastructure, défense renforcée par des agents IA de pointe. Cyber Security, AI Engineer, protection logicielle, hardening serveur, défense assistée par IA. Disponible en télétravail depuis l'UE ou le Canada, sans visa. Dans la sécurité depuis 2018. Concepteur d'Aegis." src="assets/banner-dark.svg" width="100%">
 </picture>
 
 <picture>
@@ -12,7 +12,7 @@
   <img alt="8 ans, un produit, de 2018 à 2026. Plus de 3 000 activations de licence. 4 revendeurs sur 3 continents. 3 358 tests dans mon open source." src="assets/stats-dark-fr.svg" width="100%">
 </picture>
 
-**Ingénieur sécurité applicative et infrastructure augmentée par l'IA** · Cyber Security · AI Engineer
+**Ingénieur sécurité applicative et infrastructure · Défense renforcée par des agents IA de pointe** · Cyber Security · AI Engineer
 
 > **Vous recrutez un ingénieur sécurité ? Voici l'essentiel en 30 secondes.**<br>
 > **Mon métier :** protéger serveurs, infrastructures commerciales et logiciels contre tous les attaquants aguerris, assistés par l'IA ou non. De 2018 à 2026, j'ai conçu, lancé et exploité Aegis (lancé sous le nom Kube Packer, puis Delta DRM), un packer et DRM côté serveur : il protégeait les applications de ses clients pendant que je sécurisais ses serveurs.<br>
