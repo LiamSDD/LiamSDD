@@ -16,7 +16,7 @@
 > **What I do:** I protect software, servers and data. For 8 years I built, sold and defended Aegis, a packer and server-side DRM that protected other companies' apps while I protected its servers (2018 to 2026).<br>
 > **Proof:** 3,000+ license activations · paid pentests and bug bounties · held up against AI-assisted attacks in 2025 and 2026 · 3+ years shipping with AI agents daily<br>
 > **Looking for:** application, product or infrastructure security roles · remote from the EU or Canada, or hybrid in France · available now<br>
-> ▶ [Read the Aegis security case study](https://liamsdd.github.io/writing/aegis/) · [book a 20-min call](https://cal.com/liamsdd/intro-call) · [liam@ozcagency.com](mailto:liam@ozcagency.com)
+> ▶ [Read the Aegis security case study](https://liamsdd.github.io/writing/aegis/) · [liam@ozcagency.com](mailto:liam@ozcagency.com)
 
 ## What I can do for your team
 
@@ -131,4 +131,4 @@ Turns SVG into crisp, transparent PNGs with nothing but the Python standard libr
 
 ---
 
-**Open to security engineer roles** · remote from the EU or Canada, or hybrid in France · [liam@ozcagency.com](mailto:liam@ozcagency.com) · [book a call](https://cal.com/liamsdd/intro-call) · [portfolio](https://liamsdd.github.io)
+**Open to security engineer roles** · remote from the EU or Canada, or hybrid in France · [liam@ozcagency.com](mailto:liam@ozcagency.com) · [portfolio](https://liamsdd.github.io)

@@ -16,7 +16,7 @@
 > **Mon métier :** protéger les logiciels, les serveurs et les données. De 2018 à 2026, j'ai conçu, lancé et exploité Aegis, un packer et DRM côté serveur : il protégeait les applications de ses clients pendant que je sécurisais ses serveurs.<br>
 > **Résultats :** plus de 3 000 activations de licence · pentests rémunérés et bug bounties · une infrastructure restée debout face à des attaques assistées par l'IA en 2025 et 2026 · plus de 3 ans de développement quotidien avec des agents IA<br>
 > **Ce que je recherche :** un poste en sécurité applicative, produit ou infrastructure · en télétravail depuis l'UE ou le Canada, ou en hybride en France · disponible immédiatement<br>
-> ▶ [Lire l'étude de cas sécurité d'Aegis](https://liamsdd.github.io/writing/aegis/?lang=fr) · [Réserver un appel de 20 minutes](https://cal.com/liamsdd/intro-call) · [liam@ozcagency.com](mailto:liam@ozcagency.com)
+> ▶ [Lire l'étude de cas sécurité d'Aegis](https://liamsdd.github.io/writing/aegis/?lang=fr) · [liam@ozcagency.com](mailto:liam@ozcagency.com)
 
 ## Ce que je peux apporter à votre équipe
 
@@ -131,4 +131,4 @@ Convertit des SVG en PNG nets et transparents avec la seule bibliothèque standa
 
 ---
 
-**Disponible pour un poste en sécurité** · en télétravail depuis l'UE ou le Canada, ou en hybride en France · [liam@ozcagency.com](mailto:liam@ozcagency.com) · [réserver un appel](https://cal.com/liamsdd/intro-call) · [portfolio](https://liamsdd.github.io/?lang=fr)
+**Disponible pour un poste en sécurité** · en télétravail depuis l'UE ou le Canada, ou en hybride en France · [liam@ozcagency.com](mailto:liam@ozcagency.com) · [portfolio](https://liamsdd.github.io/?lang=fr)
