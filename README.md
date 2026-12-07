@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="LiamSDD, Security Engineer: client, server and software security, AI-powered. I protect software, servers and data against skilled attackers, with AI in my defence and testing. Available for work, remote, EU and Canada (no visa needed). Security since 2018. Founder of Aegis and Uplyze." src="assets/banner-dark.svg" width="100%">
+  <img alt="LiamSDD, Security Engineer: client, server and software security, AI-powered. I protect software, servers and data against skilled attackers, with AI in my defence and testing. Available for work, remote, EU and Canada (no visa needed). Security since 2018. Built, shipped and operated Aegis and Uplyze." src="assets/banner-dark.svg" width="100%">
 </picture>
 
 <picture>
@@ -40,7 +40,7 @@
 
 A packer and server-side DRM. Developers shipped their Windows games and apps through Aegis, and it defended them against cracking, tampering and reverse engineering, from basic attempts to advanced work in IDA, Ghidra, Binary Ninja, x64dbg and Process Hacker. At the same time, I defended Aegis's own servers: two attack surfaces, one product. Tested by paid pentesters and AI-assisted attacks.
 
-**3,000+ licence activations** · founder and security engineer · May 2018 to Oct 2026<br>
+**3,000+ licence activations** · built, shipped and operated end to end · May 2018 to Oct 2026<br>
 [shieldaegis.cloud](https://shieldaegis.cloud) · [video](assets/demos/aegis-demo-1080p60.mp4) · [case study](https://liamsdd.github.io/writing/aegis/) · private source
 
 </td>
