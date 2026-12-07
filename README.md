@@ -3,27 +3,27 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="LiamSDD, Security Engineer: client, server and software security, AI-powered. I protect software, servers and data against skilled attackers, with AI in my defence and testing. Available for work, remote, EU and Canada (no visa needed). Security since 2018. Built, shipped and operated Aegis and Uplyze." src="assets/banner-dark.svg" width="100%">
+  <img alt="LiamSDD, Security Engineer: client, server and software security, AI-powered. I protect software, servers and data against skilled attackers, with AI in my defense and testing. Available for work, remote, EU and Canada (no visa needed). Security since 2018. Built, shipped and operated Aegis and Uplyze." src="assets/banner-dark.svg" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark-v5.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stats-light-v5.svg">
-  <img alt="8 years of client and server security. 3,000+ licence activations with Aegis. 3+ years working with AI agents daily. 3,358 tests in my open-source projects." src="assets/stats-dark-v5.svg" width="100%">
+  <img alt="8 years of client and server security. 3,000+ license activations with Aegis. 3+ years working with AI agents daily. 3,358 tests in my open-source projects." src="assets/stats-dark-v5.svg" width="100%">
 </picture>
 
 > **Hiring a security engineer? Here's the 30-second version.**<br>
 > **What I do:** I protect software, servers and data. For 8 years I built, sold and defended Aegis, a packer and server-side DRM that protected other companies' apps while I protected its servers (2018 to 2026).<br>
-> **Proof:** 3,000+ licence activations · paid pentests and bug bounties · held up against AI-assisted attacks in 2025 and 2026 · 3+ years shipping with AI agents daily<br>
+> **Proof:** 3,000+ license activations · paid pentests and bug bounties · held up against AI-assisted attacks in 2025 and 2026 · 3+ years shipping with AI agents daily<br>
 > **Looking for:** application, product or infrastructure security roles · remote from the EU or Canada, or hybrid in France · available now<br>
 > ▶ [Read the Aegis security case study](https://liamsdd.github.io/writing/aegis/) · [book a 20-min call](https://cal.com/liamsdd/intro-call) · [liam@ozcagency.com](mailto:liam@ozcagency.com)
 
 ## What I can do for your team
 
-- **Stop tampered clients.** I harden native C++ apps against tampering and reverse engineering: integrity checks, anti-debugging, code virtualisation, a custom packer, and protection that changes on every build. Built to stand up to reverse engineering in IDA, Ghidra, Binary Ninja, x64dbg and Process Hacker.
-- **Keep the server in charge.** Licences, sessions and device checks are decided on the server, behind rate limiting, IP allow-listing and row-level security, with traffic encrypted end to end.
+- **Stop tampered clients.** I harden native C++ apps against tampering and reverse engineering: integrity checks, anti-debugging, code virtualization, a custom packer, and protection that changes on every build. Built to stand up to reverse engineering in IDA, Ghidra, Binary Ninja, x64dbg and Process Hacker.
+- **Keep the server in charge.** Licenses, sessions and device checks are decided on the server, behind rate limiting, IP allow-listing and row-level security, with traffic encrypted end to end.
 - **Prove it under real attack.** I paid pentesters and ran bug bounties on my own product. In late 2025 and early 2026, skilled pentesters attacked it with AI tools, and it held up.
-- **Put AI on defence.** AI reads my logs, flags crack attempts, reviews code and fuzzes; my countermeasures react in real time.
+- **Put AI on defense.** AI reads my logs, flags crack attempts, reviews code and fuzzes; my countermeasures react in real time.
 - **Run AI agents safely.** 3+ years working with AI agents every day. My automated, deployed agents run under rules I set, enforced in code by my own guardrails: no destructive commands, no leaked secrets, nothing marked done without proof.
 - **Work in a team, or lead one.** I built Aegis with engineers and experts from my network, sold it through 4 resellers in France, Asia and the US, and owned it end to end.
 
@@ -40,7 +40,7 @@
 
 A packer and server-side DRM. Developers shipped their Windows games and apps through Aegis, and it defended them against cracking, tampering and reverse engineering, from basic attempts to advanced work in IDA, Ghidra, Binary Ninja, x64dbg and Process Hacker. At the same time, I defended Aegis's own servers: two attack surfaces, one product. Tested by paid pentesters and AI-assisted attacks.
 
-**3,000+ licence activations** · built, shipped and operated end to end · May 2018 to Oct 2026<br>
+**3,000+ license activations** · built, shipped and operated end to end · May 2018 to Oct 2026<br>
 [shieldaegis.cloud](https://shieldaegis.cloud) · [video](assets/demos/aegis-demo-1080p60.mp4) · [case study](https://liamsdd.github.io/writing/aegis/) · private source
 
 </td>
@@ -123,7 +123,7 @@ Turns SVG into crisp, transparent PNGs with nothing but the Python standard libr
 
 ## Stack
 
-**Security:** packers and server-side DRM · anti-tamper and anti-debugging · code virtualisation · applied cryptography · server and database hardening · pentesting · AI-assisted defence<br>
+**Security:** packers and server-side DRM · anti-tamper and anti-debugging · code virtualization · applied cryptography · server and database hardening · pentesting · AI-assisted defense<br>
 **Reverse-engineering tools I defend against:** IDA · Ghidra · Binary Ninja · x64dbg · Process Hacker<br>
 **Daily:** C++ · C · Python · TypeScript · PHP · SQL · Postgres · Next.js · React · Electron<br>
 **AI agents:** Claude Code · Anthropic API · Codex · Cursor · MCP · multi-agent · evals · automated agents under code-enforced guardrails<br>
